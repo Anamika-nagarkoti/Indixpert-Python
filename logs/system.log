@@ -1,0 +1,31 @@
+2026-08-24 11:05:49 [INFO] Run started with ID: 50436a32-0c32-4b02-8d4d-d5670e1ba63b
+2026-08-24 11:05:49 [INFO] File opened: students.txt
+2026-08-24 11:05:49 [INFO] Processing student STU001 (record: d157882c)
+2026-08-24 11:05:49 [INFO] STU001 accepted and stored
+2026-08-24 11:05:49 [INFO] Processing student STU002 (record: 9e5b6fe9)
+2026-08-24 11:05:49 [INFO] STU002 accepted and stored
+2026-08-24 11:05:49 [INFO] Processing student STU003 (record: e039ef5d)
+2026-08-24 11:05:49 [ERROR] Invalid email format for missing@domain
+2026-08-24 11:05:49 [WARNING] STU003 rejected: validation failed
+2026-08-24 11:05:49 [INFO] Summary: 3 read | 2 accepted | 1 rejected
+2026-08-24 11:05:49 [INFO] All files closed. Done.
+2026-08-24 11:08:28 [INFO] Run started with ID: 5601e6a5-019d-481b-9d48-9720f27a193b
+2026-08-24 11:08:28 [INFO] File opened: students.txt
+2026-08-24 11:08:28 [INFO] Processing student STU001 (record: 091308ac)
+2026-08-24 11:08:28 [INFO] STU001 accepted and stored
+2026-08-24 11:08:28 [INFO] Processing student STU002 (record: 16f1dc7a)
+2026-08-24 11:08:28 [INFO] STU002 accepted and stored
+2026-08-24 11:08:28 [INFO] Processing student STU003 (record: 218d00bc)
+2026-08-24 11:08:28 [ERROR] Invalid email format for missing@domain
+2026-08-24 11:08:28 [WARNING] STU003 rejected: validation failed
+2026-08-24 11:08:28 [INFO] Summary: 3 read | 2 accepted | 1 rejected
+2026-08-24 11:08:28 [INFO] All files closed. Done.
+INFO:root:student is valid
+INFO:root:student is valid
+WARNING:root:student is invalid
+2026-08-24 13:23:21,286 [INFO] student is valid
+2026-08-24 13:23:21,286 [INFO] student is valid
+2026-08-24 13:23:21,286 [WARNING] student is invalid
+2026-08-24 13:29:35,517 [INFO] STU001 accepted and stored (record: 64a735fb)
+2026-08-24 13:29:35,518 [INFO] STU002 accepted and stored (record: 21c00b43)
+2026-08-24 13:29:35,518 [WARNING] STU003 rejected: validation failed (record: a4694cc6)

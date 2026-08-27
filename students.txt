@@ -1,0 +1,5 @@
+STU001,anamika,20,anamika@email.com,123 Main St,india
+STU002,yogita,22,yogita@email.com,456 Oak Ave,Canada
+STU003,kiran,17,kirang@domain,7 Elm Rd,USA49a7274e
+anamika,22,anamika@gmail.com,bageshwar,india
+699403f6,yogita,22,yogita@gmail.com,bageshwar,canda

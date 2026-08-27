@@ -1,0 +1,6 @@
+id:STU001 | name:John Doe | age:20
+email:john@email.com
+location:123 Main St, USA
+id:STU002 | name:Jane Smith | age:22
+email:jane@email.com
+location:456 Oak Ave, Canada
